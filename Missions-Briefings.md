@@ -30,9 +30,9 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 
 ## missions voilures fixes 
 
-|Numero|Type|Nombre d'aéronefs |menace|difficulté| durée estimée
-|--|--|--|--|--|--|
-| [C001-Défense de Wujha Al Hajar](Mission-C001) | CAS - SEAD? | 2 à 4 | xxx | oo | 1h00
+|Numero| Nom |Type|Nombre d'aéronefs |menace|difficulté| durée estimée 
+|--|--|--|--|--|--|--|
+| [S001](Mission-S001) | Défense de Wujha Al Hajar |CAS / (SEAD?) | 2 à 4 | xxx | oo | 1h00
 
 ## missions voilures tournantes
 
