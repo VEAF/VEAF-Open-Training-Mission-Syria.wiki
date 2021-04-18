@@ -2,7 +2,7 @@
 
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
 |--|--|--|--|--|--|
-C001-Défense de Wujha Al Hajar| 	CAS |	2 à 4 |	xxx 	|oo 	|1h00
+S001-Défense de Wujha Al Hajar| 	CAS |	2 à 4 |	xxx 	|oo 	|1h00
 
 # parametrage 
 
@@ -19,7 +19,7 @@ Avant le takeoff :
 /alias U36SYC5520894925 -convoy, side red, defense 3, armor 3, spacing 0.5, dest C001-Wujha
 ```
 
-Factultatif avant le takeoff (plus de defenses) : 
+Factultatif avant le takeoff (plus de defenses, ferme le divert) : 
 ```
 /alias U36SYC5015196779 -sa8, side red, radius 0
 /alias U36SYC5019896649 -sa15, side red, radius 0
@@ -86,5 +86,8 @@ Nombre d'appareils :
 
 
 ## WHAT IF 
+échec de mission. : 
+- Vous perdez tous les appareils
 
-- Vous perdez tous les appareils: échec de mission.
+Le divert n'est disponible que si : 
+- les menaces S/A facultatives sont détruites. Sinon il reste fermé
