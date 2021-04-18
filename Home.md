@@ -11,9 +11,9 @@ It is also possible to animate live missions with in-game [veaf tools](https://g
 
 ### Missions (A/A)
 
-Missions could be launched from In-Game Radio Menu: F10 / VEAF / MISSIONS...
+Missions can be launched from In-Game Radio Menu: F10 / VEAF / MISSIONS...
 
-See also [here](http://dcs.veaf.org:2727/missions/syria)
+See also [here](http://dcs.veaf.org:2727/missions/syria) for an updated list of missions.
 
 ### Combat Zones (A/G)
 
