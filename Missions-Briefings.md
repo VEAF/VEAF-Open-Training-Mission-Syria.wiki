@@ -32,7 +32,7 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 
 |Numero|Type|Nombre d'aéronefs |menace|difficulté| durée estimée
 |--|--|--|--|--|--|
-| [C001](Mission-C001) | CAS | 2 à 3 | xxx | oo | 1h30
+| [C001-Défense de Wujha Al Hajar](Mission-C001) | CAS | 2 à 3 | xxx | oo | 1h00
 
 ## missions voilures tournantes
 
