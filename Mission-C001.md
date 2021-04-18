@@ -32,7 +32,7 @@ Factultatif avant le takeoff (plus de defenses) :
 Un convoi russe tente de conquérir l'aéroport de Wujha Al Hajar.
 Il est impératif de le stopper avant qu'il n'arrive sur place, les forces de défense seraient rapidement submergées !
 
-TODO SITAC
+![SITAC CLOSE](https://user-images.githubusercontent.com/172286/115141818-a1543900-a03e-11eb-987f-f182d5aa9d5d.png)
 
 ## ATO
 
