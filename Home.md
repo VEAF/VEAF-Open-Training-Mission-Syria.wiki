@@ -6,11 +6,14 @@ It is also possible to animate live missions with in-game [veaf tools](https://g
 
 ## Blue Missions
 
-* [FREQ Plan](blue-freq-plan) _todo_
+* [FREQ Plan](blue-freq-plan)
+* [Missions avec briefing](Missions-Briefings)
 
 ### Missions (A/A)
 
 Missions could be launched from In-Game Radio Menu: F10 / VEAF / MISSIONS...
+
+See also [here](http://dcs.veaf.org:2727/missions/syria)
 
 ### Combat Zones (A/G)
 
