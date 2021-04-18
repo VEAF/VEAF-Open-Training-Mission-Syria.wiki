@@ -4,7 +4,7 @@
 
 - WIKI : Cliquer sur ne numéro de la mission (lien bleu)
 - WIKI : Copier le texte de paramétrage s'il existe
-- DCS : coller dans le chat
+- DCS : coller dans le chat - attention: il faut coller le texte dans le chat "à tous" et non pas "alliés" (touche Shift-Gauche + TAB par défaut); veillez à bien remettre le curseur à la fin de la ligne avant de presser "Entrée"
 - Jouer la mission
 
 ## Menaces et difficulté
@@ -32,25 +32,19 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 
 |Numero|Type|Nombre d'aéronefs |menace|difficulté| durée estimée
 |--|--|--|--|--|--|
-| [C001](https://github.com/VEAF/VEAF-Open-Training-Mission/wiki/Mission-C001) | SEAD STRIKE ESCORTE | 4 à 6 | xxxx | ooo | 1h30
-| [C002](https://github.com/VEAF/VEAF-Open-Training-Mission/wiki/Mission-C002) | CAS | 2 à 3 | xxx | oo | 1h30
-| [C003](https://github.com/VEAF/VEAF-Open-Training-Mission/wiki/Mission-C003) | DEEP STRIKE / BARCAP |	1 à 4 |	xxxx 	|oooo 	|1h00
+| [C001](Mission-C001) | CAS | 2 à 3 | xxx | oo | 1h30
 
 ## missions voilures tournantes
 
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
 |--|--|--|--|--|--|
-| C101 | Search and destroy |1 à 2 | x | o | 1h00
-| C102 | Projection de troupes |2 à 3 | x | oo | 1h20
-| C103 | SAR (Search & rescue) |1 à 4 | xx | ooo | 1h00
 
 ## mission mixtes (JAAT)
 |Numero|Type|Nombre d’aéronefs |menace|difficulté| durée estimée
 |--|--|--|--|--|--|
-| [C501](https://github.com/VEAF/VEAF-Open-Training-Mission/wiki/Mission-C501) | Interdiction / Extraction | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 1h15min
-| [C502](Mission-C502) | Escorte / CAS | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 1h15min
 
 
 
 > exemple mission vierge
-> [mission exemple](https://github.com/VEAF/VEAF-Open-Training-Mission/wiki/Demo-mission)
+
+[mission exemple](Demo-mission)
