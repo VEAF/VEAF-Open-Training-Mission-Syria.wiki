@@ -2,7 +2,7 @@
 
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
 |--|--|--|--|--|--|
-C001| 	CAS |	2 à 4 |	xxx 	|oo 	|1h00
+C001-Défense de Wujha Al Hajar| 	CAS |	2 à 4 |	xxx 	|oo 	|1h00
 
 # parametrage 
 
