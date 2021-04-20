@@ -44,10 +44,7 @@ Alliés, démarrer le convoi NEPTUNE à destination du PALAIS
 
 **mission en cours de préparation**
 
-Un convoi russe tente de conquérir l'aéroport de Wujha Al Hajar.
-Il est impératif de le stopper avant qu'il n'arrive sur place, les forces de défense seraient rapidement submergées !
-
-![SITAC CLOSE](https://user-images.githubusercontent.com/172286/115141818-a1543900-a03e-11eb-987f-f182d5aa9d5d.png)
+Il faut escorter Neptune depuis l'aéroport international de Damas jusqu'au Palais.
 
 ## ATO
 
@@ -55,42 +52,38 @@ Il est impératif de le stopper avant qu'il n'arrive sur place, les forces de d�
 
 |PACKAGE|NOM FLIGHT|MISSION|
 |--|--|--|
-| 502-01 | Archer | CAS (2 à 4 appareils)
-| 502-01 | Ninja | SEAD (1 à 2 appareils)
+| 501-01 | Archer | CAS (2 à 4 appareils)
+| 501-01 | Blade | Escorte (1 à 2 appareils)
 
 ## MISSION FLOW
 
 **mission en cours de préparation**
 
-- T1 : Départ (Archer, Ninja)
-- T2 : (optionnel) SEAD par Ninja au profit d'Archer
-- T3 : Prise de position et observation sur zone (Archer)
-- T4 : Destruction du convoi, BDA (Archer)
-- T4 : RTB (Archer, Ninja)
+- T1 : Départ
+- T2 : 
+- T3 : 
+- T4 : 
+- T4 : RTB
 
 Objectif facultatifs :
-- neutraliser les défenses anti-aériennes dans la zone.
+- libérer Qabr as Sitt
 
 ## TARGET & OBJECTIVES
 
 |MOA ZONE|DMPI|Valeur|
 |--|--|--|
-|WUJAH|Base aérienne - doit rester alliée|Fort|
-|WUJAH|Convois ennemi - détruire|Fort|
-|WUJAH|Défenses ennemies - détruire|Faible|
-
-Probabilité des défenses S/A : 
-- Presence AAA type ZU23 :  Très forte
-- Presence SHORAD type SA9, SA13 :  Très forte
-- Présence de manpads : peu probable.
+|-|NEPTUNE - Convoi allié doit rester en vie|Fort|
+|-|Qabr as Sitt - doit|Moyen|
 
 ## MANDATORIES & LIMITATIONS
 
 Armement : 
-- pas de bombe à fragmentation
+- pas de bombe à fragmentation (Combat Urbain)
+- pas de bombe non guidée
+- pas de missile non guidé
 
 Aéroports ouverts : 
-- Aucune restriction
+- Mezzeh
 
 Nombre d'appareils : 
 - 1 seul appareil par participant.
