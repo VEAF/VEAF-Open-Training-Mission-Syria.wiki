@@ -26,7 +26,7 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 - 5 => mission : il faut au moins 2 packages et un mission commander. 
 
 
-# Annuaire des missions sur l'OT Caucase
+# Annuaire des missions sur l'OT Syrie
 
 ## missions voilures fixes 
 
@@ -42,6 +42,7 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 ## mission mixtes (JAAT)
 |Numero|description |Type|Nombre d’aéronefs |menace|difficulté| durée estimée
 |--|--|--|--|--|--|--|
+| [S501](Mission-S501) | Escorte / CAS | 2 à 8 | xxx | oo | 1h30
 
 
 
