@@ -4,7 +4,7 @@
 
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
 |--|--|--|--|--|--|
-| [S001](Mission-S001) | Défense de Wujha Al Hajar |CAS / (SEAD?) | 2 à 4 | xxx | oo | 1h00
+| [S501](Mission-S501) | Escorte / CAS | 2 à 8 | xxx | oo | 1h30
 
 # parametrage 
 
