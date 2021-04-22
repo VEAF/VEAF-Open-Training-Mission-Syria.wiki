@@ -16,7 +16,6 @@ Alliés
 ```
 /alias U37SBT44561200 -point PALAIS
 /alias U37SBT44561200 -infantry, side blue, radius 50
-/alias U37SBS685995 -transport, side blue, armor 1, defense 0, size 4, dest PALAIS
 ```
 
 Ennemis:
@@ -46,6 +45,11 @@ Alliés, démarrer le convoi NEPTUNE à destination du PALAIS
 
 Il faut escorter Neptune depuis l'aéroport international de Damas jusqu'au Palais.
 
+Décollage de Mezzeh.
+
+![sitac](https://user-images.githubusercontent.com/10455897/115787797-056e5880-a3c3-11eb-95a5-fb69316074ce.png)
+
+
 ## ATO
 
 **mission en cours de préparation**
@@ -54,19 +58,19 @@ Il faut escorter Neptune depuis l'aéroport international de Damas jusqu'au Pala
 |--|--|--|
 | 501-01 | Archer | CAS (2 à 4 appareils)
 | 501-01 | Blade | Escorte (1 à 2 appareils)
+| 501-01 | Bengal| CAS (1 à 2 appareils)
 
 ## MISSION FLOW
 
 **mission en cours de préparation**
 
 - T1 : Départ
-- T2 : 
-- T3 : 
-- T4 : 
+- T2 : Rejoindre l'aéroport international de Damas
+- T3 : Escorter le convoi (*déclencher le début du convoi*) de l'aéroport (W2
 - T4 : RTB
 
 Objectif facultatifs :
-- libérer Qabr as Sitt
+- Bengal: libérer Qabr as Sitt
 
 ## TARGET & OBJECTIVES
 
@@ -79,11 +83,14 @@ Objectif facultatifs :
 
 Armement : 
 - pas de bombe à fragmentation (Combat Urbain)
-- pas de bombe non guidée
-- pas de missile non guidé
+- pas de bombe non guidée en ville
+- pas de missile non guidé en ville
 
 Aéroports ouverts : 
 - Mezzeh
+
+Aéroports libérables: 
+- Qabr as Sitt
 
 Nombre d'appareils : 
 - 1 seul appareil par participant.
@@ -95,8 +102,8 @@ Nombre d'appareils :
 |NOM FLIGHT|FREQ|
 |--|--|
 |Archer| V02
-|Ninja| V07
-|DIVERT | Wujah
+|Blade| V09
+|Bengal| V10
 
 ## WHAT IF 
 échec de mission. : 
@@ -104,5 +111,4 @@ Nombre d'appareils :
 
 Le divert Helico sur Qabr as Sitt n'est disponible que si: 
 - l'aéroport a été libéré (rouges détruits sur la zone)
-- l'aéroport a été capturé (infanterie bleue déployée sur la zone)
-
+- l'aéroport a été capturé (infanterie bleue déployée sur la zone, pensez à prendre des troupes)
