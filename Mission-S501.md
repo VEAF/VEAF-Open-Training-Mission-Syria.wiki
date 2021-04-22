@@ -46,11 +46,9 @@ Alliés, démarrer le convoi NEPTUNE à destination du PALAIS
 
 ## SITAC
 
-**mission en cours de préparation**
-
 Il faut escorter Neptune depuis l'aéroport international de Damas jusqu'au Palais.
 
-Décollage de Mezzeh.
+Décollage de Mezzeh:  !! ATTENTION !! menaces Sol/Air probables près du palais, décollage 06 déconseillé !
 
 ![sitac](https://user-images.githubusercontent.com/10455897/115787797-056e5880-a3c3-11eb-95a5-fb69316074ce.png)
 
