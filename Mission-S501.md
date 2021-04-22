@@ -28,6 +28,11 @@ Ennemis:
 /alias U37SBT50571054 -infantry, side red, defense 0, armor 0, multiplier 4, radius 50, spacing 2
 # CP3 - infantry & light armor
 /alias U37SBT47031156 -infantry, side red, defense 0, armor 2, multiplier 2, radius 50, spacing 2
+
+# armor (uniquement si flight CAS disponible)
+/alias U37SBT558031 -armor, side red, defense 0, radius 50, spacing 3
+/alias U37SBT591012 -armor, side red, defense 0, radius 50, spacing 3
+/alias U37SBT446113 -armor, side red, defense 2, radius 50, spacing 3
 ```
 
 En arrivant sur l'aéroport de Damas:
@@ -49,6 +54,8 @@ Décollage de Mezzeh.
 
 ![sitac](https://user-images.githubusercontent.com/10455897/115787797-056e5880-a3c3-11eb-95a5-fb69316074ce.png)
 
+- 2 groupes de blindés légers et blindés lourds entre W1 et W2
+- 1 groupe de blindés + menace AAA possible à 600 mètres au sud du Palais
 
 ## ATO
 
