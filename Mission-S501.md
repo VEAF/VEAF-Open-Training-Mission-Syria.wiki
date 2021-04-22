@@ -63,9 +63,9 @@ Décollage de Mezzeh.
 
 |PACKAGE|NOM FLIGHT|MISSION|
 |--|--|--|
-| 501-01 | Archer | CAS (2 à 4 appareils)
-| 501-01 | Blade | Escorte (1 à 2 appareils)
-| 501-01 | Bengal| CAS (1 à 2 appareils)
+| 501-01 | Archer | CAS (2 à 4 avions)
+| 501-01 | Blade | Escorte (1 à 2 hélicoptères)
+| 501-01 | Bengal| CAS (1 à 2 hélicoptères)
 
 ## MISSION FLOW
 
