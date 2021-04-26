@@ -10,8 +10,10 @@ Copier / coller dans le chat de DCS :
 
 Avant le début de la mission :
 
-Activer la Combat Zone SCUD Factory par le menu F10
+
 ```
+Dans le menu F10 : Activer la Combat Zone SCUD Factory
+
 /secu login
 /alias U37SCU0477856197 -point SCUD
 /alias U37SCU0150289523 -convoy!120, side red, size 5, defense 4, armor 3, dest SCUD, name TIGER
