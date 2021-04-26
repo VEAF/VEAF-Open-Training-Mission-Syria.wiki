@@ -9,6 +9,8 @@ S002-Attaque de l'usine de SCUD| Strike/SEAD/CAP|       4 et + |	xxxx 	|ooo 	|1h
 Copier / coller dans le chat de DCS : 
 
 Avant le début de la mission :
+
+Activer la Combat Zone SCUD Factory par le menu F10
 ```
 /secu login
 /alias U37SCU0477856197 -point SCUD
