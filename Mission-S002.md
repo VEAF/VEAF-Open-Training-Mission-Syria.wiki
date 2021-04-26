@@ -46,9 +46,9 @@ Objectif secondaire: trouver et détruire le deuxième convoi arrivant du Nord
 |PACKAGE|NOM FLIGHT|MISSION|
 |--|--|--|
 | 502-01 | Archer | Strike (2 à 4 appareils) 
-| 502-02 | Ninja  | Strike (2 à 4 appareils) 
-| 502-03 | Lucid  | SEAD (2 à 4 appareils)
-| 502-04 | Gunstar| CAP (2 à 4 appareils)
+| 502-01 | Ninja  | Strike (2 à 4 appareils) 
+| 502-01 | Lucid  | SEAD (2 à 4 appareils)
+| 502-01 | Gunstar| CAP (2 à 4 appareils)
 
 ## MISSION FLOW
 
@@ -96,6 +96,7 @@ Nombre d'appareils :
 |Ninja| V07
 |Gunstar| V13
 |Lucid| V15
+|Package| U15 (awacs)
 |DIVERT | Wujah
 
 
