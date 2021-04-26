@@ -33,6 +33,7 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 |Numero| description |Type|Nombre d'aéronefs |menace|difficulté| durée estimée 
 |--|--|--|--|--|--|--|
 | [S001](Mission-S001) | Défense de Wujha Al Hajar |CAS / (SEAD?) | 2 à 4 | xxx | oo | 1h00
+|[S002](Mission-S002) | Attaque de l'usine de SCUD| Strike/SEAD/CAP|  4 et + |xxxx |ooo |1h30
 
 ## missions voilures tournantes
 
