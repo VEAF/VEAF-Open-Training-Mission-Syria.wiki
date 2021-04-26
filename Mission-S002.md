@@ -102,5 +102,5 @@ Nombre d'appareils :
 
 ## WHAT IF 
 échec de mission. : 
-- Vous perdez tous les appareils
+- L'usine n'est pas détruite
 
