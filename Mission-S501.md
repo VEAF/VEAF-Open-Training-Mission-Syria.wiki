@@ -24,15 +24,15 @@ Ennemis:
 /alias U37SBT5442105271 -infantry, side red, defense 0, armor 0, multiplier 2
 # CP1 - infantry
 /alias U37SBT51460900 -infantry, side red, defense 0, armor 0, multiplier 2, radius 50, spacing 2
-/alias U37SBT51460900 -name W3
+/alias U37SBT51460900 -point W3
 
 # CP2 - infantry
 /alias U37SBT50571054 -infantry, side red, defense 0, armor 0, multiplier 4, radius 50, spacing 2
-/alias U37SBT50571054 -name W4
+/alias U37SBT50571054 -point W4
 
 # CP3 - infantry & light armor
 /alias U37SBT47031156 -infantry, side red, defense 0, armor 2, multiplier 2, radius 50, spacing 2
-/alias U37SBT47031156 -name W5
+/alias U37SBT47031156 -point W5
 
 # armor (uniquement si flight CAS disponible)
 /alias U37SBT558031 -armor, side red, defense 0, radius 50, spacing 3
