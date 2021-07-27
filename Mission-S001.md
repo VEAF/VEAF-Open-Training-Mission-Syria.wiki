@@ -10,19 +10,17 @@ Copier / coller dans le chat de DCS :
 
 Avant le début de la mission :
 ```
-/alias u36SYC4652696450 -armor, side blue, radius 10
-/alias u36SYC4652696450 -point C001-Wujha
+/alias -s001-1, password briefingsyria21
 ```
 
 Avant le takeoff : 
 ```
-/alias U36SYC5520894925 -convoy, side red, defense 3, armor 3, spacing 0.5, dest C001-Wujha
+/alias -s001-2, password briefingsyria21
 ```
 
 Factultatif avant le takeoff (plus de defenses, ferme le divert) : 
 ```
-/alias U36SYC5015196779 -sa8, side red, radius 0
-/alias U36SYC5019896649 -sa15, side red, radius 0
+/alias -s001-3, password briefingsyria21
 ```
 
 # briefing
