@@ -12,39 +12,14 @@ Copier / coller dans le chat de DCS :
 
 Avant le début de la mission :
 
-Alliés
 ```
-/alias U37SBT44561200 -point PALAIS
-/alias U37SBT44561200 -infantry, side blue, radius 50
-```
-
-Ennemis:
-```
-# Héliport Qabr as Sitt
-/alias U37SBT5442105271 -infantry, side red, defense 0, armor 0, multiplier 2
-# CP1 - infantry
-/alias U37SBT51460900 -infantry, side red, defense 0, armor 0, multiplier 2, radius 50, spacing 2
-/alias U37SBT51460900 -point W3
-
-# CP2 - infantry
-/alias U37SBT50571054 -infantry, side red, defense 0, armor 0, multiplier 4, radius 50, spacing 2
-/alias U37SBT50571054 -point W4
-
-# CP3 - infantry & light armor
-/alias U37SBT47031156 -infantry, side red, defense 0, armor 2, multiplier 2, radius 50, spacing 2
-/alias U37SBT47031156 -point W5
-
-# armor (uniquement si flight CAS disponible)
-/alias U37SBT558031 -armor, side red, defense 0, radius 50, spacing 3
-/alias U37SBT591012 -armor, side red, defense 0, radius 50, spacing 3
-/alias U37SBT446113 -armor, side red, defense 2, radius 50, spacing 3
+/alias -s501-1, password briefingsyria21
 ```
 
 En arrivant sur l'aéroport de Damas:
 
-Alliés, démarrer le convoi NEPTUNE à destination du PALAIS
 ```
-/alias U37SBS685995 -transport, side blue, armor 1, defense 0, size 4, dest PALAIS
+/alias -s501-2, password briefingsyria21
 ```
 
 # briefing
