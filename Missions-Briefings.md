@@ -45,7 +45,7 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 |--|--|--|--|--|--|--|
 | [S501](Mission-S501) | Escorte / CAS | 2 à 8 | xxx | oo | 1h30
 | [S502](Mission-S502) | Escorte / CAS | 2 à 8 | xxx | oo | 1h30
-
+| [S503](Mission-S503) | CAS | 2 à 6 | xxx | oo | 1h
 
 
 ## exemple mission vierge
