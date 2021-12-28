@@ -44,6 +44,7 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 |Numero|description |Type|Nombre d’aéronefs |menace|difficulté| durée estimée
 |--|--|--|--|--|--|--|
 | [S501](Mission-S501) | Escorte / CAS | 2 à 8 | xxx | oo | 1h30
+| [S502](Mission-S502) | Escorte / CAS | 2 à 8 | xxx | oo | 1h30
 
 
 
