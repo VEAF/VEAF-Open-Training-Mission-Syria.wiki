@@ -33,7 +33,7 @@ Avant le début de la mission :
 /alias -sa6#U36SXB9903665467, side red, spacing 0.5
 
 # Eglantine - Convoi bleu de Haifa vers Naqoura (CAS)
-/alias -transport#U36SXB9145429587, side blue, defense 1, dest NAQOURA HELIPT, spacing 0.5
+/alias -transport#U36SXB9145429587, side blue, defense 1, dest NAQOURA HELIPT, size 3, armor 1, spacing 0.5
 ```
 
 # briefing
